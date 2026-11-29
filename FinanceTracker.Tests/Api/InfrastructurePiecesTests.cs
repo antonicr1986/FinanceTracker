@@ -123,6 +123,7 @@ public class InfrastructurePiecesTests
 
         Assert.Contains(logger.Entries, entry => entry.Message.Contains("123456"));
         Assert.Contains(logger.Entries, entry => entry.Message.Contains("654321"));
+        Assert.DoesNotContain(logger.Entries, entry => entry.Message.Contains("ana@test.com"));
     }
 
     [Fact]
